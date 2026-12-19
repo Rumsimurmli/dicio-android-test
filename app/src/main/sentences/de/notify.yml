@@ -7,3 +7,7 @@ notifications:
   - (habe|hab) ich neue? (benachrichtigung<en?>)|nachrichten
   - gibt es neue? (benachrichtigung<en?>)|nachrichten
   - ((kannst du)? (mein<e?>|die)? (neue<n?>|neueste<n?>)?)? benachrichtigung<en?> (vorlesen|anzeigen)
+
+reply:
+  - antworte an? (die|auf)? letzte? nachricht (von .who.) (mit der nachricht|text .message.)?
+  - sende eine antwort (an .who.)? (mit der nachricht|text .message.)?
